@@ -208,6 +208,15 @@ h2 {
   height: auto;
 }
 
+.post-video {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .post-navigation {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -336,5 +345,76 @@ h2 {
 
   .post-gallery-stacked {
     display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .shortbox-review {
+    --mobile-gutter: clamp(1rem, 5vw, 2rem);
+  }
+
+  .shortbox-review .site-header,
+  .shortbox-review .site-footer {
+    padding-inline: var(--mobile-gutter);
+  }
+
+  .shortbox-review .site-header .logo {
+    font-size: clamp(1rem, 4.3vw, 1.25rem);
+  }
+
+  .shortbox-review .main-nav {
+    gap: clamp(0.625rem, 3vw, 1.5rem);
+  }
+
+  .shortbox-review main {
+    width: auto;
+    margin-inline: var(--mobile-gutter);
+  }
+
+  .shortbox-review .post-header {
+    padding: 2.75rem 0 1.5rem;
+  }
+
+  .shortbox-review .post-header h1 {
+    font-size: clamp(1.875rem, 6.5vw, 3rem);
+    line-height: 1.24;
+    text-wrap: balance;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  .shortbox-review .post-meta {
+    margin-top: 1rem;
+  }
+
+  .shortbox-review .post-image {
+    aspect-ratio: auto;
+  }
+
+  .shortbox-review .post-image img {
+    height: auto;
+  }
+
+  .shortbox-review .post-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .shortbox-review .post-body {
+    max-width: none;
+    overflow-wrap: anywhere;
+  }
+
+  .shortbox-review .post-aside p:last-child,
+  .shortbox-review .post-body p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .shortbox-review .post-body .lead {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.5;
   }
 }
